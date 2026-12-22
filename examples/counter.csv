@@ -1,0 +1,4 @@
+seq,time_us,event,state
+1,0,start,"{""counter"": 0}"
+2,100,increment,"{""counter"": 1}"
+3,200,resume,"{""counter"": 1}"
