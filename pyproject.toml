@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replaycheck"
+version = "0.1.0"
+description = "Find the first observable divergence in two ordered simulation traces."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
+
+[project.scripts]
+replaycheck = "replaycheck:main"
+
+[tool.setuptools]
+py-modules = ["replaycheck"]
